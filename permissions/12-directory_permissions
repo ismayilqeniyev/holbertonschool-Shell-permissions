@@ -1,2 +1,2 @@
 #!/bin/bash
-mkdir -p my_dir && chmod 751 my_dir
+bash -c 'mkdir -p my_dir; chmod 751 my_dir'
